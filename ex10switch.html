@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let angulo = Number(prompt("Digite o valor do ângulo:"));
+
+switch (true) {
+
+    case (angulo > 0 && angulo < 90):
+        alert("Ângulo agudo");
+        break;
+
+    case (angulo == 90):
+        alert("Ângulo reto");
+        break;
+
+    case (angulo > 90 && angulo < 180):
+        alert("Ângulo obtuso");
+        break;
+
+    case (angulo == 0 || angulo == 180):
+        alert("Ângulo raso");
+        break;
+
+    case (angulo > 180 && angulo < 360):
+        alert("Ângulo côncavo");
+        break;
+
+    case (angulo == 360):
+        alert("Ângulo completo");
+        break;
+
+    default:
+        alert("Ângulo inválido");
+}
+</script>
+</body>
+</html>

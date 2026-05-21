@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+const totalDias = Number(prompt("Digite a quantidade de dias vividos:"))
+
+const anos = Math.floor(totalDias / 365)
+const meses = Math.floor((totalDias % 365) / 30)
+const dias = (totalDias % 365) % 30
+
+alert(
+  "Você viveu aproximadamente:\n" +
+  anos + " anos, " +
+  meses + " meses e " +
+  dias + " dias."
+)
+    </script>
+</body>
+</html>

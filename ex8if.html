@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let resultado = prompt(
+    "Digite o resultado do jogo (vitória, empate ou derrota):"
+);
+
+resultado = resultado.toLowerCase();
+
+if (resultado == "vitória" || resultado == "vitoria") {
+    alert("Seu time ganhou 3 pontos");
+}
+else if (resultado == "empate") {
+    alert("Seu time ganhou 1 ponto");
+}
+else if (resultado == "derrota") {
+    alert("Seu time ganhou 0 pontos");
+}
+else {
+    alert("Resultado inválido");
+}
+</script>
+</body>
+</html>
